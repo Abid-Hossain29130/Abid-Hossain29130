@@ -1,54 +1,33 @@
-# Abid Hossain | Computational Physics & AI for Science Researcher
+# Abid Hossain | Computational Physics & Trustworthy AI
 
-> **BSc Physics (National University of Bangladesh) | R&D Research Intern (CARSIT UK) | Global Quantum Computing Ambassador | NASA ARSET Scholar**
+> **B.Sc. (Honours) Physics (National University of Bangladesh) · Lead Student Researcher (CARSIT, UK) · DAAD GATEWAY.UP Participant · GQMC Local Ambassador**
 
-I am an aspiring computational researcher bridging the gap between theoretical physics, satellite earth observations, and applied machine learning. My work focuses on building explainable AI models and retrieval-augmented reasoning systems to solve complex environmental and physical problems. I am currently preparing for fully funded postgraduate research opportunities (Master's/PhD) in Germany, Ireland, and Japan starting Fall 2027.
-
----
-
-### 🔬 Highlighted Research Portfolio
-
-#### 🌍 [Prediction-to-Policy-PM25-XAI-RAG-Framework](https://github.com/Abid-Hossain29130/Prediction-to-Policy-PM25-XAI-RAG-Framework)
-
-*An end-to-end MLOps and Generative AI framework for urban environmental governance.*
-
-* **Data Fusion:** Integrated ground-level telemetry (OpenAQ), historical meteorology (Open-Meteo), and satellite reanalysis data (NASA MERRA-2).
-* **Explainable ML:** Benchmarked XGBoost, Random Forest, and Ridge Regression ($R^2 = 0.740$ benchmark) with SHAP (Shapley Additive Explanations) interpretability and 5-fold chronological validation.
-* **Geospatial Risk Mapping:** Implemented Inverse Distance Weighting (IDW) to map health risk assessments across 92 administrative Thanas in Dhaka.
-* **Policy RAG Agent:** Created a local ChromaDB vector database containing national statutory frameworks (APCR 2022, NAQMP 2024-2030) and built a Groq-orchestrated RAG LLM pipeline to generate zero-hallucination Environmental Action Advisory Briefs.
-* *Supervised by Prof. Dr. Karim Mohammed Rezaul during my research internship at the Centre for Applied Research in Software & IT (CARSIT), UK.*
-
-#### ⚛️ Quantum Computing & Foundations
-
-* **Quantum Simulation:** Python-based numerical simulations of classic quantum mechanics systems (e.g., Infinite Square Well wavefunctions).
-* **Quantum Circuits:** Designing and executing quantum algorithms and circuit architectures using the **IBM Qiskit** framework.
+I am a final-year B.Sc. (Honours) Physics undergraduate applying mathematical modeling and reproducible software engineering to explainable machine learning, hallucination-mitigated retrieval-augmented generation (RAG), and applied post-quantum cryptography.
 
 ---
 
-### 🏆 Credentials & Achievements
+### Flagship Research Repository
 
-* **Global Quantum Computing (GQMC) Ambassador:** Ranked in the **Top 5 Globally** in ambassador outreach and science communication, focused on democratizing quantum education in Bangladesh.
-* **NASA ARSET Scholar:** Completed certified technical training under the NASA Applied Remote Sensing Training (ARSET) program, focusing on *Monitoring Groundwater Changes for Water Resources Management* using GRACE-FO telemetry.
+#### [Prediction-to-Policy-PM25-XAI-RAG-Framework](https://github.com/Abid-Hossain29130/Prediction-to-Policy-PM25-XAI-RAG-Framework)
 
----
+*An end-to-end explainable ML and statutory RAG framework for urban air quality decision support (supervised by Prof. Dr. Karim Mohammed Rezaul, CARSIT UK).*
 
-### 🛠️ Technical Toolkit
-
-* **Languages:** Python (NumPy, Pandas, Scikit-learn, XGBoost, Matplotlib), R, LaTeX
-* **Quantum & AI:** Qiskit, ChromaDB (Vector DB), Hugging Face, LLM APIs (OpenAI/Groq/Ollama)
-* **Workflow:** Git/GitHub version control, Google Colab Pro execution environments
-* **Academic Preparation:**
-  * **IELTS Academic:** In progress (Target: 7.5+)
-  * **German Language:** A1/A2 level preparation in progress
+* **Leakage-Free Forecasting:** Chronological walk-forward XGBoost predicting T+24h PM₂.₅ over NASA MODIS AOD & meteorological telemetry (`R² = 0.744`, `MAE = 10.03 µg/m³`, `+3.1%` skill over persistence; HLN-corrected Diebold–Mariano transition-regime analysis `+15.8%`, *p* < 0.0001).
+* **Explainability & Risk Mapping:** Global **TreeSHAP** and local **LIME** attributions integrated with geospatial health-risk mapping across Dhaka.
+* **Grounded Policy RAG:** Local **ChromaDB** retrieval over WHO 2021, APCR 2022, and NAQMP 2024–2030 policy corpora audited by a cross-model LLM-as-a-Judge & BERTScore pipeline (`0.0%` statutory citation hallucination, `1.000` citation context precision, `0.922` semantic faithfulness).
 
 ---
 
-### 📡 Connectivity & Collaboration
+### Selected Credentials & Training
 
-I am highly open to collaborating on projects at the intersection of computational physics, atmospheric modeling, and quantum information science.
+* **DAAD GATEWAY.UP Autumn School (Universität Potsdam, Sep–Oct 2026):** Competitively selected participant in Germany's BMFTR-funded Earth & computational science cohort.
+* **ICTP–PWF AI for Physicists Masterclass (Nov 2026):** Training by Forschungszentrum Jülich & CERN ATLAS (regularization, BDTs, GNNs, scientific LLMs).
+* **NASA ARSET Certificate (May 2026):** *Monitoring Groundwater Changes for Water Resources Management* (GRACE-FO / GLDAS).
+* **Global Quantum Mechanics Challenge (GQMC Hamburg):** Official Local Ambassador (`AC-2026-AHOSSAIN-ae307289d54b83f497c4bdae15a0d1b6`).
 
-* **Email:** [abidhossain29130@gmail.com](mailto:abidhossain29130@gmail.com)
-* **LinkedIn:** [Abid Hossain](https://www.linkedin.com/in/abidhossain-physics/)
-* **ORCID / ResearchGate:** *(Profiles in preparation alongside ongoing journal submissions)*
+---
 
-*“Transforming raw scientific observations into explainable predictive models and actionable policy.”*
+### Technical Stack & Connectivity
+
+* **Computing:** Python (NumPy, SciPy, Pandas, Scikit-learn, XGBoost, Matplotlib, foundational PyTorch), R, SQL, Git/GitHub, LaTeX, ChromaDB, Qiskit
+* **Email:** [abidhossain29130@gmail.com](mailto:abidhossain29130@gmail.com) · **LinkedIn:** [linkedin.com/in/abidhossain-physics](https://www.linkedin.com/in/abidhossain-physics/) · **ORCID:** [0009-0003-4119-9618](https://orcid.org/0009-0003-4119-9618)
